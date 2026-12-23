@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Performance EDA</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #24292f;
+      background-color: #ffffff;
+    }
+    h1 { border-bottom: 1px solid #d0d7de; padding-bottom: 10px; }
+    h2 { margin-top: 28px; color: #0969da; }
+    code { background: #f6f8fa; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 18px;
+      background: #2da44e;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <h1>Student Performance EDA</h1>
+  <p>An exploratory data analysis of the <strong>Student Performance</strong> dataset (<code>student-mat.csv</code>) looking at how study habits and past grades relate to final student outcomes (<code>G3</code>).</p>
+
+  <h2>Objectives</h2>
+  <ul>
+    <li>Explore how study time, absences, and previous grades (<code>G1</code>, <code>G2</code>) relate to final grades (<code>G3</code>).</li>
+    <li>Identify which groups of students may need extra academic support.</li>
+  </ul>
+
+  <h2>Workflow (Pseudocode)</h2>
+  <ol>
+    <li>Load <code>student+performance.zip</code> and extract <code>student-mat.csv</code></li>
+    <li>Inspect dataset shape and check for missing values</li>
+    <li>Compute correlations between numeric features and final grade (<code>G3</code>)</li>
+    <li>Visualize <code>G3</code> distribution and <code>G3</code> across <code>studytime</code> groups</li>
+    <li>Summarize key findings and limitations</li>
+  </ol>
+
+  <h2>Key Findings</h2>
+  <ul>
+    <li><strong>Final grades (<code>G3</code>) distribution:</strong> Most students score in the middle range, while a small group gets very low scores (including zeros) and needs early attention.</li>
+    <li><strong>Strongest correlations with <code>G3</code>:</strong> Previous period grades (<code>G1</code> and <code>G2</code>) show the strongest positive correlation with <code>G3</code>.</li>
+    <li><strong>Study time effect:</strong> Students who spend more weekly time studying tend to have a slightly higher median final grade.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <ul>
+    <li>Correlation does not prove causation.</li>
+    <li>This analysis only covers the math course table (<code>student-mat.csv</code>).</li>
+  </ul>
+
+  <h2>Notebook</h2>
+  <a class="btn" href="https://github.com/ishig1/student-performance-eda/blob/main/student_performance_eda.ipynb" target="_blank">View Jupyter Notebook on GitHub</a>
+</body>
+</html>
