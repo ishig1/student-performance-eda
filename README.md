@@ -1,5 +1,4 @@
 # student-performance-eda
-# Student Performance EDA
 
 An exploratory data analysis of the **Student Performance** dataset (`student-mat.csv`) looking at how study habits and past grades relate to final student outcomes (`G3`).
 
